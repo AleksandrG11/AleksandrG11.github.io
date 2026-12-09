@@ -1,0 +1,157 @@
+{
+  "checked_at": "2026-12-09T16:01:35.196328+00:00",
+  "entries": [
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot Free",
+      "url": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
+      "en": [
+        "2,000 code completions per month",
+        "Copilot Free includes a monthly allowance of 2,000 code completions. Other features have separate usage limits."
+      ],
+      "ru": [
+        "2 000 автодополнений кода в месяц",
+        "Бесплатный Copilot включает 2 000 автодополнений кода ежемесячно. Для других функций действуют отдельные ограничения."
+      ],
+      "es": [
+        "2.000 autocompletados de código al mes",
+        "Copilot Free incluye 2.000 autocompletados de código al mes. Otras funciones tienen límites distintos."
+      ],
+      "verified_at": "2026-12-09T16:01:26.021626+00:00",
+      "kind": "coding"
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare Workers AI",
+      "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "en": [
+        "10,000 Neurons per day",
+        "Workers AI has a daily free allocation of 10,000 Neurons. Neurons measure compute, not requests or tokens. Check model eligibility before use."
+      ],
+      "ru": [
+        "10 000 Neurons в сутки",
+        "Workers AI включает бесплатный дневной объём в 10 000 Neurons. Это единицы вычислений, а не количество запросов или токенов. Проверьте доступность нужной модели."
+      ],
+      "es": [
+        "10.000 Neurons al día",
+        "Workers AI incluye una asignación gratuita diaria de 10.000 Neurons, unidades de cómputo, no de solicitudes ni tokens. Comprueba qué modelos están disponibles."
+      ],
+      "verified_at": "2026-12-09T16:01:25.434180+00:00",
+      "kind": "api"
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini API",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "en": [
+        "Model-dependent free tier",
+        "Some Gemini API models have a free tier; others do not. Check the specific model's pricing and account eligibility before relying on free access."
+      ],
+      "ru": [
+        "Бесплатный тариф зависит от модели",
+        "Для некоторых моделей Gemini API предусмотрен бесплатный тариф, для других — нет. Проверяйте условия конкретной модели и доступность для аккаунта."
+      ],
+      "es": [
+        "Nivel gratuito según el modelo",
+        "Algunos modelos de Gemini API ofrecen un nivel gratuito y otros no. Comprueba el precio del modelo y la disponibilidad para tu cuenta."
+      ],
+      "verified_at": "2026-12-09T16:01:26.116557+00:00",
+      "kind": "api"
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "url": "https://openrouter.ai/pricing",
+      "en": [
+        "50 free-model requests a day",
+        "The Free plan permits 50 free-model requests per day and 20 per minute. This allowance applies to free variants, not all models."
+      ],
+      "ru": [
+        "50 запросов в день к бесплатным моделям",
+        "Бесплатный план допускает 50 запросов в сутки и 20 в минуту. Лимит относится к бесплатным вариантам, а не ко всем моделям."
+      ],
+      "es": [
+        "50 solicitudes diarias a modelos gratuitos",
+        "El plan Free permite 50 solicitudes diarias a modelos gratuitos y 20 por minuto. No se aplica a todos los modelos."
+      ],
+      "verified_at": "2026-12-09T16:01:25.667707+00:00",
+      "kind": "api"
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral Free mode",
+      "url": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
+      "en": [
+        "Free mode does not include API usage",
+        "Mistral documents a trial allowance for its tools, but Free mode does not include API calls. API usage requires eligible paid access."
+      ],
+      "ru": [
+        "Бесплатный режим не включает API",
+        "Документация Mistral предусматривает пробный объём для инструментов, но не API-вызовы в бесплатном режиме. Для API требуется соответствующий платный доступ."
+      ],
+      "es": [
+        "El modo gratuito no incluye API",
+        "Mistral documenta una asignación de prueba para sus herramientas, pero el modo Free no incluye llamadas API. El uso de API requiere acceso de pago elegible."
+      ],
+      "verified_at": "2026-12-09T16:01:26.069382+00:00",
+      "kind": "interface"
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras Inference",
+      "url": "https://inference-docs.cerebras.ai/support/rate-limits",
+      "kind": "trial",
+      "en": [
+        "$5 trial; payment method required",
+        "New accounts receive $5 in trial credits after payment-method verification; they expire after 30 days. This is not a recurring free quota."
+      ],
+      "ru": [
+        "Пробные $5; нужен способ оплаты",
+        "Новые аккаунты получают $5 после подтверждения способа оплаты; кредиты действуют 30 дней. Это не регулярный бесплатный лимит."
+      ],
+      "es": [
+        "Prueba de $5; método de pago obligatorio",
+        "Las cuentas nuevas reciben $5 tras verificar el método de pago. Caducan en 30 días; no es una cuota gratuita recurrente."
+      ],
+      "verified_at": "2026-12-09T16:01:26.394026+00:00"
+    },
+    {
+      "id": "azure_translate",
+      "name": "Azure Translator",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/translator/",
+      "kind": "translation",
+      "en": [
+        "F0: up to 2 million characters/month",
+        "The published allowance covers standard translation and custom translation training combined. Check subscription and regional eligibility."
+      ],
+      "ru": [
+        "F0: до 2 млн символов в месяц",
+        "Опубликованный объём общий для стандартного перевода и обучения пользовательского переводчика. Проверяйте регион и подписку."
+      ],
+      "es": [
+        "F0: hasta 2 millones de caracteres al mes",
+        "La cuota publicada combina traducción estándar y entrenamiento personalizado. Comprueba la disponibilidad regional y de la suscripción."
+      ],
+      "verified_at": "2026-12-09T16:01:35.190767+00:00"
+    },
+    {
+      "id": "google_translate",
+      "name": "Google Cloud Translation",
+      "url": "https://cloud.google.com/products/translate/pricing",
+      "kind": "translation",
+      "en": [
+        "NMT: first 500,000 characters/month",
+        "The standard NMT allowance is applied as a monthly $10 credit. Other translation modes have different prices."
+      ],
+      "ru": [
+        "NMT: первые 500 000 символов в месяц",
+        "Лимит стандартного NMT предоставляется как ежемесячный кредит $10. Другие режимы перевода тарифицируются отдельно."
+      ],
+      "es": [
+        "NMT: primeros 500.000 caracteres al mes",
+        "La cuota NMT estándar se aplica como crédito mensual de $10. Otros modos de traducción tienen precios distintos."
+      ],
+      "verified_at": "2026-12-09T16:01:27.078846+00:00"
+    }
+  ]
+}
